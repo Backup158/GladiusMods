@@ -85,8 +85,17 @@ Exalted Sorcerer
 >> Princep units could've been Magos Dominatus and Skitarii Marshal but they had too many self-naming lines
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3472270831]Reinforcements - Emperor's Children[/url]
-> Not covered: Land Speeder, Predator, Scout Bike
->> Most don't have appropriate Chaos lines (most lines are explicitly loyalist). 
+[table]
+[tr][td]Chaos Space Marine[/td][td]
+Scout Biker
+[/td][/tr]
+[tr][td]Chaos Rhino, with Defiler selection sounds[/td][td]
+Land Speeder
+[/td][/tr]
+[tr][td]Chaos Land Raider, with Defiler production completed sounds[/td][td]
+Predator
+[/td][/tr]
+[/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521997549]Reinforcements - Imperial Fists[/url]
 > Not Covered: Tempest, Storm Speeder Thunderstrike, Terminator Void Shield
