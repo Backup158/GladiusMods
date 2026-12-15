@@ -151,12 +151,29 @@ Predator
 >> Thunderfire Cannon: Tech Marine (subject to change)
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3585678451]Reinforcements - Genestealer Cult[/url]
-> Not Covered: Achilles Ridgerunner, Acolyte Hybrid, Acolyte Saboteur, Basilisk, Goliath Rockgrinder, Goliath Truck, Guardsman, Heavy Weapons Squad, Hybrid Metamorph, Hydra, Leman Russ Battle Tank, Magus, Neophyte Hybrid, Neophyte Hybrid Heavy, Primus, Rogal Dorn Battle Tank, Tank Commander, Techpriest Enginseer
->> Only lines from Tyranids
->> The Guard are too loyalist
+> I've reused the Guard lines, but cut out the lines that mention the vehicle name if possible. For technical reasons, this may remove some or all of the specific lines. For example, Guardsman movement only gets 1 line cut, but the Leman Russ selection (for the Goliath Truck) is cut completely. The Guard voices are clear, so it's harder to mix and match as I did with Chaos.
+> I left most of the Guard lines intact. Mentions of the Emperor apply to the four-armed Emperor too, of course. Harder to handwave the Imperium lines though.
 > Reused Lines
->> Lictor (Medium): Neurolictor
->> Trygon (Heavy): Patriarch
+[table]
+[tr][td]Guardsman[/td][td]
+Achilles Ridgerunner
+[/td][/tr]
+[tr][td]Leman Russ Battle Tank (Cut)[/td][td]
+Goliath Rockgrinder, Goliath Truck, Rogal Dorn Battle Tank
+[/td][/tr]
+[tr][td]Termagaunt (Small)[/td][td]
+Acolyte Hybrid, Acolyte Saboteur, Neophyte Hybrid, Neophyte Hybrid Heavy
+[/td][/tr]
+[tr][td]Medium, with Small movement[/td][td]
+Magus, Primus
+[/td][/tr]
+[tr][td]Lictor (Medium)[/td][td]
+Neurolictor
+[/td][/tr]
+[tr][td]Trygon (Heavy)[/td][td]
+Patriarch
+[/td][/tr]
+[/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3589429762]Reinforcements - Iron Warriors[/url]
 [table]
