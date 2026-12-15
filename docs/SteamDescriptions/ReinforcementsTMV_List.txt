@@ -98,12 +98,25 @@ Predator
 [/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521997549]Reinforcements - Imperial Fists[/url]
-> Not Covered: Tempest, Storm Speeder Thunderstrike, Terminator Void Shield
->> Most units name themselves
+> Left silent: Terminator Void Shield
 > Reused Lines
->> Aquila Macro Cannon: Devastator Artillery
->> Devestator Space Marine: Devastator Centurion
->> Headquarters: Tactical Bastion (Fortress of Redemption names itself)
+[table]
+[tr][td]Devastator Space Marine[/td][td]
+Devastator Centurion
+[/td][/tr]
+[tr][td]Land Speeder (Cut)[/td][td]
+Storm Speeder Thunderstrike
+[/td][/tr]
+[tr][td]Razorback (Cut)[/td][td]
+Whirlwind
+[/td][/tr]
+[tr][td]Aquila Macro Cannon[/td][td]
+Devastator Artillery
+[/td][/tr]
+[tr][td]Headquarters[/td][td]
+Field Hospital, Tactical Bastion
+[/td][/tr]
+[/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3554496237]Reinforcements - Hive Fleet Cerberus[/url]
 > Reused Lines
