@@ -168,7 +168,7 @@ Acolyte Hybrid, Acolyte Saboteur, Neophyte Hybrid, Neophyte Hybrid Heavy
 Magus, Primus
 [/td][/tr]
 [tr][td]Lictor (Medium)[/td][td]
-Neurolictor
+Neurolictor, Hybrid Metamorph
 [/td][/tr]
 [tr][td]Trygon (Heavy)[/td][td]
 Patriarch
