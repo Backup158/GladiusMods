@@ -96,6 +96,9 @@
     <entry name="uwu_ValhallanIceWarriors_Chenkov_Execute" value="<string name='Actions/AstraMilitarum/uwu_ValhallanIceWarriors_Chenkov_Execute'/>"/>
     <entry name="uwu_ValhallanIceWarriors_Chenkov_ExecuteDescription" value="Unit has increased attacks, moreso for melee weapons."/>
     <entry name="uwu_ValhallanIceWarriors_Chenkov_ExecuteFlavor" value="<string name='Actions/AstraMilitarum/uwu_ValhallanIceWarriors_Chenkov_ExecuteFlavor'/>"/>
+    <entry name="AstraMilitarum/GulagGainsChenkov" value="Chenkov's Sentence Delivered"/>
+    <!-- <entry name="AstraMilitarum/GulagGainsChenkovsDescription" value=""/> -->
+    <entry name="AstraMilitarum/GulagGainsChenkovFlavor" value="<string name='Traits/AstraMilitarum/GulagGainsFlavor'/>"/>
     <!--    The Red Hammer of the Emperor -->
     <entry name="AstraMilitarum/uwu_ValhallanIceWarriors_Banehammer_Execute" value="<string name='Actions/AstraMilitarum/uwu_ValhallanIceWarriors_Banehammer_Execute'/>"/>
     <!-- <entry name="AstraMilitarum/uwu_ValhallanIceWarriors_Banehammer_ExecuteDescription" value=""/> -->

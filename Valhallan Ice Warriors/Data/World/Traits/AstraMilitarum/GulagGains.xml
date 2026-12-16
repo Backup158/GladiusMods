@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<trait category="Buff" icon="Attributes/Ore" rankMax="2">
+<trait category="Buff" icon="Attributes/Ore">
 	<modifiers>
 		<modifier>
 			<effects>
-				<ore addMin="7" addMax="21"/>
-				<influence add="5" addMax="15"/>
+				<ore add="7"/>
+				<influence add="5"/>
 			</effects>
 		</modifier>
 	</modifiers>
