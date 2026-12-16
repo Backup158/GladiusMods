@@ -1,2 +1,15 @@
 <?xml version=1.0 encoding=utf-8?>
-<!-- No TMV -->
+<!-- Razorback (Cut) -->
+<!-- Attack6 names self -->
+<!-- Move3 names self -->
+<!-- Select2 names self -->
+<unit dlc="Supplement6">
+  <responses>
+    <action name="UseWeapon/HunterKillerMissile" sound="Units/SpaceMarines/TooManyVoices/Vehicles/Razorback_Ability_HunterKiller" soundCount="3"/>
+    <action name="CreateSmokeScreen" sound="Units/SpaceMarines/TooManyVoices/Vehicles/Razorback_Ability_Smoke" soundCount="3"/>
+    <attack sound="Units/SpaceMarines/TooManyVoices/Vehicles/Razorback_Attack" soundCount="6"/>
+    <move sound="Units/SpaceMarines/TooManyVoices/Vehicles/Razorback_Move" soundCount="3"/>
+    <select sound="Units/SpaceMarines/TooManyVoices/Vehicles/Razorback_Select" soundCount="2"/>
+    <!-- <productionCompleted sound="Units/SpaceMarines/TooManyVoices/Vehicles/Razorback_Complete" soundCount="1"/> -->
+  </responses>
+</unit>
