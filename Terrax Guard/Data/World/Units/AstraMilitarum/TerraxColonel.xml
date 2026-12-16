@@ -242,7 +242,7 @@
 					</areas>
 				</target>
 			</beginTargets>
-		</bringItDown>
+		</genericUnitAbility>
 		<summaryExecution cooldown="1" rank="2" 
 				requiredActionPoints="0"
 				consumedActionPoints="0"
