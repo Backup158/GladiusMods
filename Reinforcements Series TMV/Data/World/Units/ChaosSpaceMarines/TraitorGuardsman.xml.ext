@@ -1,2 +1,14 @@
 <?xml version=1.0 encoding=utf-8?>
 <!-- TMV does have Guardsman lines, but those are loyalist -->
+<!-- Cultist -->
+<unit>
+  <responses>
+    <action name="UseWeapon/FragGrenade" sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Attack" soundCount="8"/>
+    <action name="UseWeapon/KrakGrenade" sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Attack" soundCount="8"/>
+    <action name="ChaosSpaceMarines/CultistSacrifice" sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Ability_Sacrifice" soundCount="1"/>
+    <attack sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Attack" soundCount="8"/>
+    <move sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Move" soundCount="8"/>
+    <select sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Select" soundCount="4"/>
+    <productionCompleted sound="Units/ChaosSpaceMarines/TooManyVoices/Infantry/Cultist_Complete" soundCount="1"/>
+  </responses>
+</unit>

@@ -3,8 +3,22 @@
 >> TMV doesn't have voices for Kastelans
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3417456436]Reinforcements - Chaos Space Marines - New Units[/url]
-> Not covered: Poxwalkers, Lord of Skulls, Tzeentch Librarian, Slaanesh Chaplain, Predator Destructor, Knight Despoiler
+> Not covered: Tzeentch Librarian, Slaanesh Chaplain
 >> Neutrals have no lines and traitor variants don't have appropriate Chaos lines (most lines are explicitly loyalist).
+[table]
+[tr][td]Chaos Spawn[/td][td]
+Poxwalkers
+[/td][/tr]
+[tr][td]Cultist[/td][td]
+Traitor Guardsmen
+[/td][/tr]
+[tr][td]Greater Brass Scorpion[/td][td]
+Lord of Skulls, Knight Despoiler
+[/td][/tr]
+[tr][td]Chaos Land Raider, with Defiler production completed sounds[/td][td]
+Predator Destroyer
+[/td][/tr]
+[/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3411909499]Reinforcements - Raider Orks[/url]
 
