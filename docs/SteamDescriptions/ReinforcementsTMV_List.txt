@@ -46,8 +46,22 @@ Malcador Infernus
 [/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3419109732]Reinforcements - Increased Group Sizes for lowcost Units[/url]
-> Not covered; Drukhari, Sisters of Battle, Battalion of Field Ordnance Batteries, Battalion of Ratlings, Squad of Primaris Aggressors, Squad of Primaris Intercessors, Squad of Primaris Invader ATVs, Squad of Scouts, Squad of Storm Speeder Thunderstrikes, Squad of Whirlwinds
+> Not covered; Drukhari, Sisters of Battle, Battalion of Field Ordnance Batteries, Battalion of Ratlings, Squad of Scouts
 >> TMV don't have voices for those factions and units
+[table]
+[tr][td]Tactical Space Marines[/td][td]
+Squad of Primaris Aggressors, Squad of Primaris Intercessors
+[/td][/tr]
+[tr][td]Scout Biker (Cut)[/td][td]
+Squad of Primaris Invader ATVs
+[/td][/tr]
+[tr][td]Land Speeder (Cut)[/td][td]
+quad of Storm Speeder Thunderstrikes
+[/td][/tr]
+[tr][td]Razorback (Cut)[/td][td]
+Squad of Whirlwinds
+[/td][/tr]
+[/table]
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3434234472]Reinforcements - World Eaters[/url]
 
