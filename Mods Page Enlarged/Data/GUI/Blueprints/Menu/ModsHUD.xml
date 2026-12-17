@@ -14,8 +14,8 @@
 	</container>
 	<component preferredSize="FillParent 30"/>
 	<!-- Navigation buttons -->
-	<!-- Moving these from the top to the bottom -->
-	<container layout.alignment="BottomRight" layout.collapseInvisible="1" preferredSize="FillParent WrapContent">
+	<!-- Moving these from the bottom to the right. Its block is locked into the bottom. -->
+	<container layout.alignment="MiddleRight" layout.collapseInvisible="1" preferredSize="FillParent WrapContent">
 		<navigationOKButton/>
 		<navigationButton name="steamWorkshopButton" label.caption="<string name='GUI/SteamWorkshop'/>"/>
 	</container>
