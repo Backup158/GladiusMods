@@ -35,8 +35,13 @@
 					<world:cityActionsPanel name="cityActionsPanel"
 						preferredSize="206 WrapContent"/>
 				</container>
-				<world:itemsPanel name="itemsPanel" preferredSize="156 WrapContent"/>
-				<world:cargoPanel name="cargoPanel" preferredSize="180 WrapContent"/>
+				<container layout.alignment="BottomLeft"
+                    	layout.collapseInvisible="1" 
+						layout.direction="TopToBottom"
+                    	preferredSize="WrapContent FillParent">
+					<world:itemsPanel name="itemsPanel" preferredSize="156 WrapContent"/>
+					<world:cargoPanel name="cargoPanel" preferredSize="180 WrapContent"/>
+				</container>
 			</container>
 			<!-- Chat -->
 			<container layout="Relative" layout.alignment="BottomRight" 
@@ -57,13 +62,16 @@
 					<imageButton name="statsButton" hint="<style name='Heading'/><string name='GUI/Stats'/> [<control name='Controls/ToggleStatsPanel'/>]" image.texture="Icons/Stats"
 							unpressedTexture="GUI/ShadowedButton"
 							pressedTexture="GUI/ShadowedButton" showEffect="FadeIn" hideEffect="FadeOut" control="Controls/ToggleStatsPanel"/>
-					<imageButton name="researchButton" hint="<style name='Heading'/><string name='GUI/Research'/> [<control name='Controls/OpenResearchScreen'/>]" image.texture="Icons/Research"
+					<imageButton name="notificationsButton" hint="<string name='GUI/NotificationsHint'/>" image.texture="Icons/Events"
+							unpressedTexture="GUI/ShadowedButton"
+							pressedTexture="GUI/ShadowedButton" showEffect="FadeIn" hideEffect="FadeOut" control="Controls/OpenNotificationsScreen"/>
+					<imageButton name="researchButton" hint="<string name='GUI/ResearchHint'/>" image.texture="Icons/Research"
 							unpressedTexture="GUI/ShadowedButton"
 							pressedTexture="GUI/ShadowedButton" showEffect="FadeIn" hideEffect="FadeOut" control="Controls/OpenResearchScreen"/>
-					<imageButton name="questsButton" hint="<style name='Heading'/><string name='GUI/Quests'/> [<control name='Controls/OpenQuestsScreen'/>]" image.texture="Icons/Quests"
+					<imageButton name="questsButton" hint="<string name='GUI/QuestsHint'/>" image.texture="Icons/Quests"
 							unpressedTexture="GUI/ShadowedButton"
 							pressedTexture="GUI/ShadowedButton" showEffect="FadeIn" hideEffect="FadeOut" control="Controls/OpenQuestsScreen"/>
-					<imageButton name="compendiumButton" hint="<style name='Heading'/><string name='GUI/Compendium'/> [<control name='Controls/OpenCompendiumScreen'/>]" image.texture="Icons/Compendium"
+					<imageButton name="compendiumButton" hint="<string name='GUI/CompendiumHint'/>" image.texture="Icons/Compendium"
 							unpressedTexture="GUI/ShadowedButton"
 							pressedTexture="GUI/ShadowedButton" showEffect="FadeIn" hideEffect="FadeOut" control="Controls/OpenCompendiumScreen"/>
 				</container>
