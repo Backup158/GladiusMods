@@ -15,8 +15,10 @@
 	<component preferredSize="FillParent 30"/>
 	<!-- Navigation buttons -->
 	<!-- Moving these from the bottom to the right. Its block is locked into the bottom. -->
+	<!-- preferredSize FillParent WrapContent can be slimmed down so the two buttons get stacked vertically. However, this makes it more centered, falling under the mod list. -->
+	<!-- Instead, I'm adding preferredSize to the Steam Workshop button to make space horizontally. -->
 	<container layout.alignment="MiddleRight" layout.collapseInvisible="1" preferredSize="FillParent WrapContent">
 		<navigationOKButton/>
-		<navigationButton name="steamWorkshopButton" label.caption="<string name='GUI/SteamWorkshop'/>"/>
+		<navigationButton preferredSize="80 30" name="steamWorkshopButton" label.caption="<string name='GUI/SteamWorkshop'/>"/>
 	</container>
 </menu:modsHUD>
