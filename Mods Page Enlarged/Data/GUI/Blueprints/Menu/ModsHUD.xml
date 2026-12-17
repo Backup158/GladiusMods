@@ -8,14 +8,14 @@
 	<component preferredSize="FillParent 30"/>
 	<!-- The mod list -->
 	<container layout.alignment="TopCenter" layout.gap="20 20" preferredSize="FillParent 540">
-		<!-- preferredSize was "400 WrapContent"-->
-		<!-- maxSize was 0 550 -->
-		<list name="list" surface.texture="GUI/ShadowedSurface" preferredSize="800 WrapContent" maxSize="0 900" weights="FillAll 1"/>
+		<!-- preferredSize was "400 WrapContent". This makes it wider. -->
+		<!-- maxSize was 0 550. This makes it longer, since I've moved it up. -->
+		<list name="list" surface.texture="GUI/ShadowedSurface" preferredSize="1000 WrapContent" maxSize="0 1000" weights="FillAll 1"/>
 	</container>
 	<component preferredSize="FillParent 30"/>
 	<!-- Navigation buttons -->
 	<!-- Moving these from the top to the bottom -->
-	<container layout.alignment="TopCenter" layout.collapseInvisible="1" preferredSize="FillParent WrapContent">
+	<container layout.alignment="BottomRight" layout.collapseInvisible="1" preferredSize="FillParent WrapContent">
 		<navigationOKButton/>
 		<navigationButton name="steamWorkshopButton" label.caption="<string name='GUI/SteamWorkshop'/>"/>
 	</container>
