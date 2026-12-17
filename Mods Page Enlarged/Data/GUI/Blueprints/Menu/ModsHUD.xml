@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Align MiddleCenter to TopCenter -->
+<!-- 1240 720 size increased -->
+<menu:modsHUD extends="HUD" layout="Flow" layout.alignment="TopCenter" layout.gap="0 0" layout.direction="TopToBottom" preferredSize="1680 1080" showEffect="FadeInRight" hideEffect="FadeOutRight">
+	<!-- The "Mods" Label. I'm keeping it so there's some buffer between the top -->
+	<label caption="<style name='ShadowedMenuTitle'/><string name='GUI/Mods'/>"/>
+	<image texture="GUI/HeadlineBar" color="GUI/HeadlineBar"/>
+	<component preferredSize="FillParent 30"/>
+	<!-- The mod list -->
+	<container layout.alignment="TopCenter" layout.gap="20 20" preferredSize="FillParent 540">
+		<!-- preferredSize was "400 WrapContent"-->
+		<!-- maxSize was 0 550 -->
+		<list name="list" surface.texture="GUI/ShadowedSurface" preferredSize="800 WrapContent" maxSize="0 900" weights="FillAll 1"/>
+	</container>
+	<component preferredSize="FillParent 30"/>
+	<!-- Navigation buttons -->
+	<!-- Moving these from the top to the bottom -->
+	<container layout.alignment="TopCenter" layout.collapseInvisible="1" preferredSize="FillParent WrapContent">
+		<navigationOKButton/>
+		<navigationButton name="steamWorkshopButton" label.caption="<string name='GUI/SteamWorkshop'/>"/>
+	</container>
+</menu:modsHUD>
